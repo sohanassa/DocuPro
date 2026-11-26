@@ -1,0 +1,8 @@
+.DS_Store
+.env
+.data/
+backend/data/
+backend/target/
+document-worker/.venv/
+__pycache__/
+*.py[cod]
